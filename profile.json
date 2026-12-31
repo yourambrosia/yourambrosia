@@ -71,7 +71,8 @@
     "overrides": {
       "candy_app": {
         "icon": "favorite",
-        "shape": "soft"
+        "shape": "soft",
+        "text": "My first app — made because I couldn't find an ad-free step counter with a nice design."
       }
     },
     "empty": "No description yet.",
