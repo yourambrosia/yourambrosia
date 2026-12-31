@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "login": "yourambrosia",
+  "seed": "#B6C4ED",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "stack"
+  ],
+  "hero": {
+    "greeting": "hey, i'm",
+    "name": "",
+    "subtitle": "your short bio goes here.\nsecond line about what you build",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "palette",
+        "label": "your tag 1"
+      },
+      {
+        "icon": "favorite",
+        "label": "your tag 2"
+      },
+      {
+        "icon": "terminal",
+        "label": "your tag 3"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "your age / role / vibe"
+      },
+      {
+        "icon": "palette",
+        "label": "what you like making or exploring"
+      },
+      {
+        "icon": "favorite",
+        "label": "one more fun fact about you"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": []
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "candy_app"
+    ],
+    "overrides": {
+      "candy_app": {
+        "icon": "favorite",
+        "shape": "soft"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/your_username"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:steam",
+        "url": "https://steamcommunity.com/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My link",
+        "url": "https://github.com/yourambrosia",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/yourambrosia?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}
