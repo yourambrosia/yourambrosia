@@ -1,7 +1,7 @@
 {
- "key": "48ffa6a6",
+ "key": "bb383655",
  "stars": 0,
- "contributions": 18,
+ "contributions": 19,
  "repos": 2,
  "followers": 0,
  "languages": [
@@ -107,7 +107,7 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 6,
     "day": 31,
     "today": true
    },
@@ -131,8 +131,8 @@
    "topics": []
   },
   {
-   "name": "candy_app",
-   "url": "https://github.com/yourambrosia/candy_app",
+   "name": "candy",
+   "url": "https://github.com/yourambrosia/candy",
    "text": "Material 3 Expressive offline step counter & widgets for Android",
    "fork": false,
    "stars": 0,
