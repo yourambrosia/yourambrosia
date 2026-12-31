@@ -18,7 +18,8 @@
     "buttons"
   ],
   "hidden": [
-    "stack"
+    "stack",
+    "stats"
   ],
   "hero": {
     "greeting": "hey, i'm",
