@@ -1,8 +1,8 @@
 {
- "key": "36244111",
+ "key": "3770b616",
  "stars": 0,
- "contributions": 19,
- "repos": 2,
+ "contributions": 24,
+ "repos": 4,
  "followers": 0,
  "languages": [
   [
@@ -107,7 +107,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 11,
     "day": 31,
     "today": true
    },
@@ -121,6 +121,30 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "jailbreakplus",
+   "url": "https://github.com/yourambrosia/jailbreakplus",
+   "text": "Coming soon — macOS desktop manager for jailbroken iPhone, iPad & iPod touch",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "jailbreak",
+    "macos"
+   ]
+  },
+  {
+   "name": "ipodplus",
+   "url": "https://github.com/yourambrosia/ipodplus",
+   "text": "Coming soon — all-in-one macOS music suite for classic iPods & Apple Music",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "ipod",
+    "macos"
+   ]
+  },
   {
    "name": "yourambrosia",
    "url": "https://github.com/yourambrosia/yourambrosia",

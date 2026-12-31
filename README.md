@@ -6,7 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<a href="https://github.com/yourambrosia/candy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-candy-dark.svg"><img src="assets/project-candy-light.svg" width="49%" alt="candy"></picture></a>
+<a href="https://github.com/yourambrosia/candy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-candy-dark.svg"><img src="assets/project-candy-light.svg" width="49%" alt="candy"></picture></a>&nbsp;<a href="https://github.com/yourambrosia/ipodplus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ipodplus-dark.svg"><img src="assets/project-ipodplus-light.svg" width="49%" alt="ipodplus"></picture></a>
+
+<a href="https://github.com/yourambrosia/jailbreakplus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jailbreakplus-dark.svg"><img src="assets/project-jailbreakplus-light.svg" width="49%" alt="jailbreakplus"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
