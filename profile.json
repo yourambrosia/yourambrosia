@@ -66,13 +66,25 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "candy"
+      "candy",
+      "ipodplus",
+      "jailbreakplus"
     ],
     "overrides": {
       "candy": {
         "icon": "favorite",
         "shape": "soft",
         "text": "My first app — made because I couldn't find an ad-free step counter with a nice design."
+      },
+      "ipodplus": {
+        "icon": "music_note",
+        "shape": "soft",
+        "text": "Coming soon — all-in-one macOS music suite for classic iPods & Apple Music."
+      },
+      "jailbreakplus": {
+        "icon": "terminal",
+        "shape": "soft",
+        "text": "Coming soon — macOS desktop manager for jailbroken iPhone, iPad & iPod touch."
       }
     },
     "empty": "No description yet.",
