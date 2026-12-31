@@ -66,10 +66,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "candy_app"
+      "candy"
     ],
     "overrides": {
-      "candy_app": {
+      "candy": {
         "icon": "favorite",
         "shape": "soft",
         "text": "My first app — made because I couldn't find an ad-free step counter with a nice design."
@@ -99,15 +99,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/your_username"
+        "url": "https://t.me/@id2080771987"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
+        "icon": "brand:tiktok",
+        "url": "https://www.tiktok.com/@yourambrosia"
       },
       {
         "icon": "brand:steam",
-        "url": "https://steamcommunity.com/"
+        "url": "https://steamcommunity.com/id/5andora"
       }
     ],
     "variant": "chip",
