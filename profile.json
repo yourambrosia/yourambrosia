@@ -1,44 +1,41 @@
 {
   "version": 1,
   "login": "yourambrosia",
-  "seed": "#B6C4ED",
+  "seed": "#4899F4",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
     "about",
-    "stack",
     "projects",
-    "stats",
-    "streak",
     "wave",
-    "buttons"
+    "buttons",
+    "stack",
+    "streak",
+    "stats"
   ],
   "hidden": [
+    "streak",
     "stack",
     "stats"
   ],
   "hero": {
-    "greeting": "hey, i'm",
-    "name": "",
-    "subtitle": "your short bio goes here.\nsecond line about what you build",
+    "greeting": "hellooo, I'm",
+    "name": "yourambrosia",
+    "subtitle": "creating some stuff here, planning to start making more soon...",
     "typing": true,
     "avatarShape": "sunny",
     "chips": [
       {
-        "icon": "palette",
-        "label": "your tag 1"
+        "icon": "location_on",
+        "label": "Earth"
       },
       {
-        "icon": "favorite",
-        "label": "your tag 2"
-      },
-      {
-        "icon": "terminal",
-        "label": "your tag 3"
+        "icon": "code",
+        "label": "TypeScript · Python"
       }
     ]
   },
@@ -47,44 +44,71 @@
     "items": [
       {
         "icon": "person",
-        "label": "your age / role / vibe"
+        "label": "16 y.o "
       },
       {
         "icon": "palette",
-        "label": "what you like making or exploring"
+        "label": "#1 Material Expressive fan"
       },
       {
-        "icon": "favorite",
-        "label": "one more fun fact about you"
+        "icon": "location_on",
+        "label": "VAN 🇨🇦 | 🇺🇦"
       }
     ]
   },
   "stack": {
     "title": "Tech stack",
-    "groups": []
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
   },
   "projects": {
     "source": "manual",
     "repos": [
       "candy",
-      "ipodplus",
-      "jailbreakplus"
+      "jailbreakplus",
+      "ipodplus"
     ],
     "overrides": {
-      "candy": {
-        "icon": "favorite",
-        "shape": "soft",
-        "text": "My first app — made because I couldn't find an ad-free step counter with a nice design."
-      },
       "ipodplus": {
-        "icon": "music_note",
-        "shape": "soft",
-        "text": "Coming soon — all-in-one macOS music suite for classic iPods & Apple Music."
+        "shape": "flower"
       },
-      "jailbreakplus": {
-        "icon": "terminal",
-        "shape": "soft",
-        "text": "Coming soon — macOS desktop manager for jailbroken iPhone, iPad & iPod touch."
+      "candy": {
+        "icon": "progress_activity",
+        "shape": "soft"
       }
     },
     "empty": "No description yet.",
@@ -110,35 +134,34 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/@id2080771987"
-      },
-      {
         "icon": "brand:tiktok",
         "url": "https://www.tiktok.com/@yourambrosia"
       },
       {
+        "icon": "brand:telegram",
+        "url": "https://t.me/@id2080771987"
+      },
+      {
         "icon": "brand:steam",
-        "url": "https://steamcommunity.com/id/5andora"
+        "url": "https://steamcommunity.com/id/5andora/"
       }
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true,
-    "shape": "soft"
+    "card": true
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "My link",
-        "url": "https://github.com/yourambrosia",
+        "label": "My website",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/yourambrosia?tab=repositories",
+        "url": "",
         "style": "tonal"
       }
     ]
