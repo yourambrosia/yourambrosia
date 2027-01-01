@@ -20,7 +20,8 @@
   "hidden": [
     "streak",
     "stack",
-    "stats"
+    "stats",
+    "buttons"
   ],
   "hero": {
     "greeting": "hellooo, I'm",
